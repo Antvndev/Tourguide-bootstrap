@@ -1,0 +1,146 @@
+
+:root {
+    --text: hsl(210, 17%, 2%);
+    --background: hsl(180, 20%, 98%);
+    --primary: hsl(203, 100%, 50%);
+    --secondary: hsl(203, 45%, 72%);
+    --accent: hsl(203, 55%, 65%);
+}
+
+
+body {
+    background: var(--background);
+    color: var(--text);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+.card {
+    height: 100%;
+    min-height: 380px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--secondary);
+}
+
+.card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body .btn {
+    margin-top: auto;
+    background: var(--primary);
+    border: none;
+}
+.card-body .btn:hover {
+    background: var(--accent);
+}
+
+
+.hero-section {
+    background: linear-gradient(135deg, var(--accent), var(--background));
+}
+
+.hero-section img {
+    max-height: 350px;
+    object-fit: cover;
+}
+
+@media (max-width:768px) {
+    .hero-section img {
+        display: none;
+    }
+}
+
+.partner-logo {
+    opacity: 0.7;
+    transition: 0.3s ease;
+}
+.partner-logo:hover {
+    opacity: 1;
+}
+.grayscale {
+    filter: grayscale(60%);
+}
+.grayscale:hover {
+    filter: grayscale(0%);
+}
+
+.modal-nav .nav-link {
+    text-align: start;
+    cursor: pointer;
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: var(--text);
+    background-color: var(--secondary);
+    border: none;
+}
+
+.modal-nav .nav-link.active {
+    background-color: var(--primary);
+    color: white;
+}
+
+#modalContent {
+    min-height: 24rem;
+}
+
+.contact-banner {
+    background: var(--primary);
+    color: white;
+}
+
+.contact-icon {
+    font-size: 1.3rem;
+}
+
+.social-link {
+    font-size: 1.35rem;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.social-link:hover {
+    color: var(--accent);
+}
+
+.accordion-body {
+    background: var(--secondary);
+    border-left: 3px solid var(--primary);
+    border-right: 3px solid var(--primary);
+    border-bottom: 3px solid var(--primary);
+    border-radius: 0 0 6px 6px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: var(--accent);
+    color: var(--text);
+}
+
+.testimonial-card {
+    transition: 0.25s ease;
+    background-color: var(--background);
+    border: 1px solid var(--secondary);
+    border-radius: 10px;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.review-text {
+    font-size: 0.95rem;
+    color: var(--text);
+    line-height: 1.35;
+}
